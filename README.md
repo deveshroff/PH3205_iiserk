@@ -3,6 +3,7 @@
 This repository contains code I wrote while taking PH3205, offered by the Department of Physical Sciences, IISER Kolkata, in the Spring semester of 2026.
 
 **Instructor:** Dr. Rangeet Bhattacharyya 
+
 **Language:** Python
 
 It includes solved problem sets, class tests and endsem, shared as a reference for future students. Please use them to check your understanding after attempting the problems yourself.
